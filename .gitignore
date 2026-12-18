@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Data and outputs (too large / private for GitHub)
+dataset/
+datasets/
+runs/
+output_*.jpg
+plate_log.csv
+
+# Model weights: ignore all except your trained detector (~6 MB, fine for GitHub)
+*.pt
+!weights/best.pt
+
+# Secrets
+.env

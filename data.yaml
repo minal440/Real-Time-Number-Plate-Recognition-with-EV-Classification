@@ -1,0 +1,8 @@
+# Edit "path" to where your dataset folder is.
+# Roboflow exports often use "valid" instead of "val" - match the folder names you have.
+path: dataset
+train: train/images
+val: valid/images
+test: test/images
+names:
+  0: license_plate
