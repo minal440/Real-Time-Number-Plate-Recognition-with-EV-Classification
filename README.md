@@ -2,7 +2,6 @@
 
 Real-time Automatic Number Plate Recognition (ANPR) using **YOLOv8** for plate detection, **EasyOCR** for text recognition and **OpenCV** for preprocessing and Indian EV (green plate) classification. Entry and exit times are logged to CSV.
 
-Published as an IEEE conference paper (see `paper/`).
 
 ## Pipeline
 
